@@ -1,0 +1,22 @@
+FOTOS AUS DEN VIDEOS – Celine & Josef, 12.12.2026
+=================================================
+
+16 Standbilder aus den Hochzeitsvideos:
+- Bei jedem Moment wurde aus den Videobildern rund um die Stelle das schärfste ausgewählt.
+- Die Bilder wurden mit KI hochgerechnet (Real-ESRGAN), gemischt mit klassischer
+  Vergrößerung, damit Gesichter natürlich bleiben.
+- Alle haben den gleichen warmen Film-Look wie die Leinwand-Serie im Ordner leinwand/.
+
+EMPFOHLENE DRUCKGRÖSSEN (ehrlich gerechnet nach der echten Videoauflösung)
+
+Drohnenbilder (aus 4K-Video):
+01, 02, 06, 07, 09, 10, 11, 12, 13, 14
+  -> Leinwand sehr gut bis ca. 60 x 40 cm (10: 40 x 50 cm), mit Abstand betrachtet auch 75 x 50 cm
+
+Bilder vom Boden (aus Full-HD-Video):
+03, 04, 05, 08, 15, 16
+  -> Leinwand sehr gut bis ca. 30 x 20 cm, höchstens 45 x 30 cm
+  -> Ideal für Fotobuch, Bilderrahmen, kleine Leinwände, Handy/Bildschirm
+
+Formate: 3:2 quer (passt zu 30x20, 45x30, 60x40, 75x50 cm), Nr. 10 ist 4:5 hoch (40x50 cm).
+Dateien: JPEG, beste Qualität, 300 dpi eingetragen (Pixelanzahl ist entscheidend).
