@@ -13,6 +13,7 @@ M=[ # name, vid, t, halfwindow, region (x0,y0,x1,y1 rel) for sharpness
  ('G04','V023',9,1.2,None),('G05','V083',76,1.5,None),('G06','V083',69,1.2,None),
  ('G07','V068',110,3.0,None),('G08','V069',100,2.0,None),('G09','V069',148,2.0,None),
  ('G10','V069',172,2.0,None),('G11','V069',10,2.0,None),('G12','V074',60,3.0,None),
+ ('E01','V097',42,1.0,None),('E02','V097',51,1.0,None),('E03','V097',57.5,1.0,None),('E04','V097',62,1.0,None),('E05','V097',70,1.0,None),('E06','V097',45,1.0,None),
 ]
 only=sys.argv[1:]
 def lapvar(a):
@@ -36,7 +37,7 @@ def do(m):
     # extract the best as lossless png
     idx=int(best[1][1:5])-1
     r=subprocess.run(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=r_frame_rate','-of','csv=p=0',src],capture_output=True,text=True).stdout.strip()
-    n,dn=r.split('/'); fps=float(n)/float(dn)
+    n,dn=r.split(',')[0].split('\n')[0].split('/'); fps=float(n)/float(dn)
     tb=a+idx/fps
     subprocess.run(['ffmpeg','-v','error','-y','-ss',f'{tb:.4f}','-i',src,'-frames:v','1',f'{S}/stills/cand/{name}.png'],check=True)
     import shutil; shutil.rmtree(d)

@@ -20,3 +20,8 @@ Bilder vom Boden (aus Full-HD-Video):
 
 Formate: 3:2 quer (passt zu 30x20, 45x30, 60x40, 75x50 cm), Nr. 10 ist 4:5 hoch (40x50 cm).
 Dateien: JPEG, beste Qualität, 300 dpi eingetragen (Pixelanzahl ist entscheidend).
+
+Einzug mit Papa (aus dem Fotobox-Video, nur 360 x 640 Pixel):
+17, 18, 19  (Hochformat 2:3)
+  -> stark mit KI aufbereitet; schön bis ca. 13 x 18 cm, höchstens 20 x 30 cm
+  -> Gesichter sind von nahem etwas weich, aus normalem Abstand wirkt es natürlich
