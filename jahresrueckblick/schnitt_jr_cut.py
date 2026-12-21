@@ -9,14 +9,21 @@ W,H,FPS=1080,1920,30
 GRADE='eq=contrast=1.03:saturation=0.96,colorbalance=rs=0.025:bs=-0.03:rm=0.015:bm=-0.02'
 # (id, beats, cx, cy, start_for_video, zoom_dir)
 INTRO=('F733',13,0.5,0.5,None)
-SHOTS=[('F001',2,.3,.5),('F005',2,.5,.5),('V01',2,.5,.5,2.0),('F010',1,.5,.5),('F013',1,.5,.5),('F018',2,.5,.5),
+SHOTS=[('F001',2,.3,.5),('F005',2,.5,.5),('V01',2,.5,.5,2.0),('F010',1,.5,.5),('F018',2,.5,.5),
  ('F025',2,.5,.5),('F029',2,.5,.5),('V06',2,.5,.5,12.0),
- ('F034',1,.5,.5),('F036',1,.5,.5),('F040',2,.5,.5),('F041',2,.5,.45),('V15',2,.5,.5,22.0),('F147',2,.5,.5),('F253',2,.5,.5),
+ ('F034',1,.5,.5),('F036',1,.5,.5),('F138',2,None,.5),('F041',2,.5,.45),('V15',2,.5,.5,22.0),('F147',2,.5,.5),('F253',2,.5,.5),
  ('V27',2,.5,.5,15.0),('F290',1,.6,.5),('F302',1,.6,.5),('F370',2,.5,.5),('F413',2,.5,.5),('F470',2,.5,.45),('V34',2,.5,.5,0.2),
- ('F592',2,.5,.5),('F594',2,.5,.5),('V54',2,.45,.5,47.0),('F712',2,.5,.5),('V48',2,.5,.5,19.0),('V55',2,.5,.5,13.0),('KUSS',2,.5,.5),('V64',3,.5,.5,8.0)]
+ ('F592',1,.5,.5),('F594',1,.5,.5),('V54',2,.45,.5,47.0),('F712',1,.5,.5),('V48',2,.5,.5,19.0),('F720',2,.5,.6),('KUSS',2,.5,.5),
+ ('V55',2,.5,.5,13.0),('F734',2,.45,.5),('V64',3,.5,.5,8.0)]
 FINALE=('V65',5.0)   # start time in clip; runs to end of song + tail
 def photo_src(n,cx,cy,big=2):
     v=byn[n]; im=Image.open(v['file']).convert('RGB'); w,h=im.size; tw,th=W*big,H*big
+    if cx is None:  # Gruppenfoto: ganz zeigen, unscharfer Hintergrund
+        from PIL import ImageFilter
+        r=max(tw/w,th/h); bg=im.resize((round(w*r),round(h*r))); bx=(bg.width-tw)//2; by=(bg.height-th)//2
+        bg=bg.crop((bx,by,bx+tw,by+th)).filter(ImageFilter.GaussianBlur(60)); bg=Image.blend(bg,Image.new('RGB',bg.size,'black'),0.25)
+        r=tw/w; fg=im.resize((tw,round(h*r)),Image.LANCZOS); bg.paste(fg,(0,(th-fg.height)//2))
+        p=f'{SEG}/src_{n}.jpg'; bg.save(p,quality=93); return p
     r=max(tw/w,th/h); im=im.resize((round(w*r),round(h*r)),Image.LANCZOS); w,h=im.size
     x=min(max(0,round(cx*w-tw/2)),w-tw); y=min(max(0,round(cy*h-th/2)),h-th)
     p=f'{SEG}/src_{n}.jpg'; im.crop((x,y,x+tw,y+th)).save(p,quality=93); return p
