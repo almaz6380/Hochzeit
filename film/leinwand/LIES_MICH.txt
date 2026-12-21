@@ -1,18 +1,19 @@
-Leinwand-Motive Celine & Josef – druckfertig (JPEG, sRGB, beste Qualität)
+Leinwand-Motive Celine & Josef – warmer Film-Look, druckfertig (JPEG, sRGB)
 
-Größte empfohlene Druckgröße bei 150 dpi (für Leinwand mehr als genug; aus Betrachtungsabstand auch größer möglich):
+Formate: 2x3 = Hochformat (z. B. 40x60), 4x5 = Hochformat (z. B. 40x50), 3x2 = Querformat (z. B. 60x40, 90x60)
+Dreier-Set nebeneinander: 01 + 02 + 03 (alle 2x3 hochkant)
 
-01_Lichterbaum_am_See_Drohne.jpg  –  3402 x 2268 px  –  bis ca. 58 x 38 cm
-02_Braut_Portraet_hochkant.jpg  –  2267 x 3400 px  –  bis ca. 38 x 58 cm
-03_Haende_mit_Ringen.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
-04_Brautpaar_am_Altar.jpg  –  5100 x 3400 px  –  bis ca. 86 x 58 cm
-05_Brautpaar_nah_Kirche_Panorama.jpg  –  4096 x 2304 px  –  bis ca. 69 x 39 cm
-06_Kapelle_im_Schnee.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
-07_Torte_Jubel.jpg  –  5100 x 3400 px  –  bis ca. 86 x 58 cm
-08_Torte_Lachen.jpg  –  5100 x 3400 px  –  bis ca. 86 x 58 cm
-09_Brautstrauss.jpg  –  5100 x 3400 px  –  bis ca. 86 x 58 cm
-10_Brautkleid_am_Fenster.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
-11_Hotel_bei_Nacht_Drohne.jpg  –  3402 x 2268 px  –  bis ca. 58 x 38 cm
-12_Gruppenfoto_Lichterbaum_Panorama.jpg  –  4096 x 2304 px  –  bis ca. 69 x 39 cm
-13_Lichterbaum_mit_Namen.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
-14_Collage_mit_Namen.jpg  –  6000 x 4000 px  –  bis ca. 102 x 68 cm
+Größte empfohlene Druckgröße bei 150 dpi (Leinwand verträgt aus Betrachtungsabstand auch etwas mehr):
+
+01_Braut_Portraet_2x3.jpg  –  2267 x 3400 px  –  bis ca. 38 x 58 cm
+02_Brautpaar_am_Altar_2x3.jpg  –  2085 x 3128 px  –  bis ca. 35 x 53 cm
+03_Brautkleid_am_Fenster_2x3.jpg  –  1536 x 2304 px  –  bis ca. 26 x 39 cm
+04_Braut_lacht_4x5.jpg  –  2230 x 2788 px  –  bis ca. 38 x 47 cm
+05_Haende_mit_Ringen_3x2.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
+06_Lichterbaum_am_See_3x2.jpg  –  3402 x 2268 px  –  bis ca. 58 x 38 cm
+07_Lichterbaum_blaue_Stunde_3x2.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
+08_Kapelle_im_Schnee_3x2.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
+09_Brautstrauss_3x2.jpg  –  5100 x 3400 px  –  bis ca. 86 x 58 cm
+10_Hotel_bei_Nacht_3x2.jpg  –  3402 x 2268 px  –  bis ca. 58 x 38 cm
+11_Lichterbaum_mit_Namen_3x2.jpg  –  3456 x 2304 px  –  bis ca. 59 x 39 cm
+12_Collage_mit_Namen_3x2.jpg  –  6000 x 4000 px  –  bis ca. 102 x 68 cm
