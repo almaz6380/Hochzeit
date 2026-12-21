@@ -1,0 +1,38 @@
+FOTOBUCH FÜR PIXUM – Celine & Josef
+===================================
+
+Inhalt dieses Pakets
+--------------------
+Innenseiten/Seite_01.jpg … Seite_34.jpg   34 fertig gestaltete Seiten, 30 x 30 cm (+3 mm Rand), 300 dpi
+Umschlag/Umschlag_vorne.jpg               Vorderseite des Umschlags
+Umschlag/Umschlag_hinten.jpg              Rückseite des Umschlags
+
+So geht's
+---------
+1. Bei Pixum ein Fotobuch im quadratischen Format 30 x 30 cm wählen (Hardcover).
+   Tipp: Papier „matt“ oder „Premium matt“ passt am besten zum warmen Film-Look.
+   Falls angeboten: Layflat-Bindung (Seiten liegen flach) – schön bei großen Bildern.
+
+2. Mit „leerem Fotobuch“ bzw. ohne automatische Gestaltung starten
+   (keinen Assistenten, der die Fotos selbst verteilt).
+
+3. Seitenzahl auf 34 einstellen. Falls Pixum nur bestimmte Seitenzahlen erlaubt,
+   kurz Bescheid geben – dann passe ich das Buch an.
+
+4. Alle Bilder aus dem Ordner „Innenseiten“ hochladen.
+
+5. Für jede Seite das Layout mit EINEM Bild wählen und das Bild so groß ziehen,
+   dass es die ganze Seite bis über den Rand füllt (randlos).
+   Reihenfolge: Seite_01 auf die erste Seite, Seite_02 auf die zweite usw.
+   Seite 1 ist eine rechte Seite – dadurch passen die Doppelseiten
+   (z. B. Seite 32 + 33 mit deinen Schwestern liegen nebeneinander).
+
+6. Wichtig: Automatische Bildoptimierung / „Auto-Korrektur“ AUSSCHALTEN, falls angeboten.
+   Die Farben sind schon fertig abgestimmt.
+
+7. Umschlag: Umschlag_vorne.jpg auf die Vorderseite, Umschlag_hinten.jpg auf die Rückseite,
+   jeweils randlos. Buchrücken: Text „Celine & Josef · 12.12.2026“ direkt in Pixum eintippen.
+
+8. Vor dem Bestellen die Vorschau durchblättern: Kein Bild darf einen weißen Rand zeigen.
+   Ein paar Millimeter am Rand werden beim Druck abgeschnitten – das ist so eingeplant,
+   wichtige Dinge liegen nicht am Rand.
