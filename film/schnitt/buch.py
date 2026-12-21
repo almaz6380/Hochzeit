@@ -109,7 +109,7 @@ PAGES=[
  ('L_stack2',dict(a=('V:15_Erster_Tanz',0.5,0.45),b=('V:16_Erster_Tanz_Lachen',0.5,0.45),cap='Unser erster Tanz')),
  ('L_full',dict(a=('P154',0.5,0.35))),
  ('L_grid',dict(items=[('P153',0.5,0.4),('P156',0.4,0.4),('P160',0.4,0.4),('P161',0.5,0.4),('P164',0.4,0.4),('P171',0.5,0.4)],cols=3,rows=2)),
- ('L_stack2',dict(a=('P182',0.5,0.38),b=('P170',0.5,0.42))),
+ ('L_three',dict(a=('P182',0.5,0.38),b=('P170',0.42,0.45),c=('P180',0.47,0.4))),
  ('L_stack2',dict(a=('P178',0.5,0.45),b=('P126',0.5,0.5))),
  ('L_text',dict(lines=[('Danke',300,GV),('für den schönsten Tag unseres Lebens',80,CG)],img=('V:09_Brautpaar_vor_dem_Lichterbaum',0.5,0.5))),
 ]
