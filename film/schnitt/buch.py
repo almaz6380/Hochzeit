@@ -103,12 +103,14 @@ PAGES=[
  ('L_full',dict(a=('V:14_Hotel_bei_Nacht',0.5,0.5),ttl='Das Fest')),
  ('L_grid',dict(items=[('P092',0.5,0.5),('P114',0.55,0.5),('P117',0.45,0.5),('P122',0.5,0.5)],cols=2,rows=2)),
  ('L_three',dict(a=('P124',0.5,0.6),b=('P118',0.5,0.6),c=('P123',0.5,0.5))),
- ('L_grid',dict(items=[('P126',0.5,0.5),('P128',0.4,0.5),('P133',0.4,0.5),('P134',0.6,0.5)],cols=2,rows=2)),
+ ('L_grid',dict(items=[('P127',0.5,0.5),('P128',0.4,0.5),('P133',0.4,0.5),('P134',0.6,0.5)],cols=2,rows=2)),
  ('L_grid',dict(items=[('P146',0.5,0.45),('P148',0.5,0.45),('P150',0.5,0.45),('P151',0.4,0.45)],cols=2,rows=2,cap='Die Torte')),
  ('L_grid',dict(items=[('P264',0.5,0.4),('P265',0.5,0.4),('P268',0.5,0.4),('P271',0.5,0.4)],cols=2,rows=2)),
  ('L_stack2',dict(a=('V:15_Erster_Tanz',0.5,0.45),b=('V:16_Erster_Tanz_Lachen',0.5,0.45),cap='Unser erster Tanz')),
  ('L_full',dict(a=('P154',0.5,0.35))),
  ('L_grid',dict(items=[('P153',0.5,0.4),('P156',0.4,0.4),('P160',0.4,0.4),('P161',0.5,0.4),('P164',0.4,0.4),('P171',0.5,0.4)],cols=3,rows=2)),
+ ('L_stack2',dict(a=('P182',0.5,0.38),b=('P170',0.5,0.42))),
+ ('L_stack2',dict(a=('P178',0.5,0.45),b=('P126',0.5,0.5))),
  ('L_text',dict(lines=[('Danke',300,GV),('für den schönsten Tag unseres Lebens',80,CG)],img=('V:09_Brautpaar_vor_dem_Lichterbaum',0.5,0.5))),
 ]
 def make(i):
